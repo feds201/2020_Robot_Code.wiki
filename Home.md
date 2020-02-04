@@ -1,0 +1,13 @@
+*Welcome to the 2020_Robot_Code wiki!
+
+This Wiki will act as a place to keep track of daily progress, robot controls, season notes, and other valuable information
+
+*All 2020 code will be made public after the end of competition season*, and before the start of the 2021 build season so that any parts can be reused for the 2021 season.
+
+*All driver and operator controls will be posted and updated as necessary in their respective wiki pages*
+
+*** [[https://github.com/feds201/2019-Fred_Code/wiki/1.0-Driver-Controls][Driver:]]
+The Driver controls the movement of the robot (The Drivetrain) and climbing system.
+
+*** [[https://github.com/feds201/2019-Fred_Code/wiki/2.0-Operator-Controls][Operator:]]
+The Operator controls all secondary functions of the robot, including the elevator, the cargo mechanism, and the hatch mechanism.    
