@@ -1,4 +1,4 @@
-*Welcome to the 2020_Robot_Code wiki!
+** Welcome to the 2020_Robot_Code wiki!
 
 This Wiki will act as a place to keep track of robot controls, season notes, overall functions, and other valuable information
 
