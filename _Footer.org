@@ -1,3 +1,1 @@
-[[http://FEDS201.com][Website!]]
-
-[[mailto:feds201program@gmail.com][Email Us!]]
+[[http://FEDS201.com][Website!]]          [[mailto:feds201program@gmail.com][Email Us!]]
