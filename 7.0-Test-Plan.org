@@ -19,10 +19,43 @@
 
 4. Ball Pickup to Indexer:
 
-5. Target aquisition
+5. Target acquisition/Vision:
+
+    A. Vision
+        * Make sure pipeline automatically switches when in target acquisition mode.
+        * Make sure LEDs automatically switch on/off for each mode.
+        * Calibrate arm position to determine angle and and distance to target for key locations:
+            * Square to target, minimum distance
+            * Square to target, medium distance
+            * Square to target, maximum distance
+            * Top of trench
+            * Farthest allowable shooting location
+    B. If vision is not reliable, have two presets.
+        * Lower goal, close to target
+        * Outer port, close to target
+    C. Determine shooter position to hit target
+        * Line robot up to key locations listed above. Empirically determine necessary values to hit inner goal, such that the top of the parabola of the ballistic trajectory is approximately at the inner goal.
+        * Do the same thing for the lower goal.
+        * Map target angle/distance to shooting angle/RPMs
+        * Move arm to correct angle
 
 6. Ball Shooting
 
+    A. Feeder wheel speed
+    
+    B. Indexer direction, dither?
+    
+    C. Indexer presets, pause before shoot?
+    
+    D. When to actuate ball pop, spin up feeder wheel, how fast to index
+
 7. Hang
-   * Hook deploy
-   * Winch
+
+   A. Hook deploy
+        * Limit robot speed, make sure it's in 1st gear
+        * Actuate arm to 90deg so that driver can see hook move up
+   B. Winch
+        * Determine number of encoder counts for 4, 8, 12, 16 inches of vertical travel
+        * Limit motor speed
+        * Create logic so that bot moves to desired height based on encoder counts
+        * Have a hard stop on encoder counts to prevent over actuation
