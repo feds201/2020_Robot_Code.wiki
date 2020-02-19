@@ -1,8 +1,8 @@
 *Welcome to the 2020_Robot_Code wiki!
 
-This Wiki will act as a place to keep track of daily progress, robot controls, season notes, and other valuable information
+This Wiki will act as a place to keep track of robot controls, season notes, overall functions, and other valuable information
 
-*All 2020 code will be made public after the end of competition season*, and before the start of the 2021 build season so that any parts can be reused for the 2021 season.
+*All code is public*, so that any parts can be reused for future seasons.
 
 *All driver and operator controls will be posted and updated as necessary in their respective wiki pages*
 
