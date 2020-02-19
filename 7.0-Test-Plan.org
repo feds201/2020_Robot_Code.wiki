@@ -1,0 +1,28 @@
+1. Using phoenix tuner and the spark interface do the following:
+    * Verify that communication to all devices is available
+    * Make sure all talons and sparks are updated to the latest firmware
+    * Update CAN IDs and descriptions
+    * Check configurations of each talon and spark (encoder type, PID Slots, default gains, peak outputs, limit switch interactions, etc.)
+    * Actuate each device indpendently and verify that encoder counts increase/decrease as expected. That includes having the correct sign for the appropriate direction. Note which encoders need a phase change.
+    * Tune all position PIDs to good starting values
+    * Tune all velocity PIDs to good starting values
+
+2. Update all devices:
+    * Verify that RoboRio is updated as required by FRC
+    * Flash Primary and Secondary Radios and ensure that they both can connect
+    * Verify that LimeLight firmware is up to date
+    * Update code with PID values determined in step 1 and deploy
+
+3. Drivetrain:
+    * With robot on blocks, drive forward, backward, turn right, turn left.
+    * Observe encoder counts and ensure that they are updating as expected.
+
+4. Ball Pickup to Indexer:
+
+5. Target aquisition
+
+6. Ball Shooting
+
+7. Hang
+   * Hook deploy
+   * Winch
