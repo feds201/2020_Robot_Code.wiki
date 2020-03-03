@@ -10,6 +10,7 @@
 2. Update all devices:
     * Verify that RoboRio is updated as required by FRC
     * Flash Primary and Secondary Radios and ensure that they both can connect
+    * Update firmware on PDP
     * Verify that LimeLight firmware is up to date
     * Update code with PID values determined in step 1 and deploy
 
