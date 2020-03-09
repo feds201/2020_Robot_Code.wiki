@@ -4,9 +4,25 @@ Between match checklist here
 *** Electrical
 *** Programming
 ** Between Matches
-*** Mechanical
-*** Electrical
-*** Programming
+*** In the pit/in line
+1. Correct bumper color
+2. New battery installed, cable connected.
+3. Correct auton
+4. Belts on pickup are tight and seated correctly
+5. Winch straps extended and tucked into bags
+6. Relief valve closed
+7. Fuses properly seated
+8. Camera cable connected (both ends)
+*** On the field
+1. Shooter arm down and ball pick up arm in.
+2. Robot on
+3. Pre-load cells
+4. Line up robot for selected auton
+5. Hook laying flat, string on PVC intact
+6. Bumper connectors are locked down tightly
+7. Handles off
+8. Flag for announcer
+9. Drivers station has comms and camera feed is visible.
 
 ** Limelight
 
